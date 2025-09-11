@@ -205,3 +205,12 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+
+json/
+cours.json
+inscriptions.json
+notes.json
+rapport_erreurs.json
+output.json
+
+myenv/
