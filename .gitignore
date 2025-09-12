@@ -210,7 +210,7 @@ json/
 cours.json
 inscriptions.json
 notes.json
-rapport_erreurs.json
-output.json
+# rapport_erreurs.json
+# output.json
 
 myenv/

@@ -1,0 +1,301 @@
+[
+    {
+        "matricule": "2023001",
+        "nom": "Dupont",
+        "prenom": "Marie",
+        "annee_etude": 1,
+        "ects_total_inscrits": 19,
+        "ects_total_reussis": 19,
+        "moyenne_ponderee": 14.42,
+        "reussite": true,
+        "details": [
+            {
+                "mnemonique": "MAT101",
+                "intitule": "Analyse mathématique I",
+                "credit": 5,
+                "titulaire": "Pr. Lefèvre",
+                "note": 14
+            },
+            {
+                "mnemonique": "INF120",
+                "intitule": "Introduction à la programmation",
+                "credit": 6,
+                "titulaire": "Dr. Martin",
+                "note": 16
+            },
+            {
+                "mnemonique": "STA100",
+                "intitule": "Statistiques de base",
+                "credit": 4,
+                "titulaire": "Pr. Dubois",
+                "note": 12
+            },
+            {
+                "mnemonique": "PSY100",
+                "intitule": "Introduction à la psychologie",
+                "credit": 4,
+                "titulaire": "Dr. Moreau",
+                "note": 15
+            }
+        ]
+    },
+    {
+        "matricule": "2023002",
+        "nom": "Lambert",
+        "prenom": "Thomas",
+        "annee_etude": 1,
+        "ects_total_inscrits": 19,
+        "ects_total_reussis": 19,
+        "moyenne_ponderee": 12.11,
+        "reussite": true,
+        "details": [
+            {
+                "mnemonique": "MAT101",
+                "intitule": "Analyse mathématique I",
+                "credit": 5,
+                "titulaire": "Pr. Lefèvre",
+                "note": 13
+            },
+            {
+                "mnemonique": "INF120",
+                "intitule": "Introduction à la programmation",
+                "credit": 6,
+                "titulaire": "Dr. Martin",
+                "note": 12
+            },
+            {
+                "mnemonique": "HIS115",
+                "intitule": "Histoire contemporaine",
+                "credit": 3,
+                "titulaire": "Pr. Fontaine",
+                "note": 11
+            },
+            {
+                "mnemonique": "STA200",
+                "intitule": "Statistiques inférentielles",
+                "credit": 5,
+                "titulaire": "Pr. Dubois",
+                "note": 12
+            }
+        ]
+    },
+    {
+        "matricule": "2023002",
+        "nom": "Lambert",
+        "prenom": "Thomas",
+        "annee_etude": 2,
+        "ects_total_inscrits": 21,
+        "ects_total_reussis": 16,
+        "moyenne_ponderee": 11.81,
+        "reussite": true,
+        "details": [
+            {
+                "mnemonique": "MAT201",
+                "intitule": "Analyse mathématique II",
+                "credit": 5,
+                "titulaire": "Pr. Lefèvre",
+                "note": 14
+            },
+            {
+                "mnemonique": "INF220",
+                "intitule": "Structures de données",
+                "credit": 6,
+                "titulaire": "Dr. Martin",
+                "note": 13
+            },
+            {
+                "mnemonique": "STA200",
+                "intitule": "Statistiques inférentielles",
+                "credit": 5,
+                "titulaire": "Pr. Dubois",
+                "note": 12
+            },
+            {
+                "mnemonique": "PSY210",
+                "intitule": "Psychologie cognitive",
+                "credit": 5,
+                "titulaire": "Dr. Moreau",
+                "note": 8
+            }
+        ]
+    },
+    {
+        "matricule": "2023003",
+        "nom": "Nguyen",
+        "prenom": "Clara",
+        "annee_etude": 3,
+        "ects_total_inscrits": 20,
+        "ects_total_reussis": 20,
+        "moyenne_ponderee": 14.75,
+        "reussite": true,
+        "details": [
+            {
+                "mnemonique": "PSY310",
+                "intitule": "Neuropsychologie",
+                "credit": 6,
+                "titulaire": "Dr. Bernard",
+                "note": 16
+            },
+            {
+                "mnemonique": "STA300",
+                "intitule": "Modélisation statistique",
+                "credit": 5,
+                "titulaire": "Pr. Dubois",
+                "note": 14
+            },
+            {
+                "mnemonique": "INF320",
+                "intitule": "Algorithmes avancés",
+                "credit": 6,
+                "titulaire": "Dr. Martin",
+                "note": 13
+            },
+            {
+                "mnemonique": "ETH200",
+                "intitule": "Éthique et déontologie",
+                "credit": 3,
+                "titulaire": "Pr. Petit",
+                "note": 17
+            }
+        ]
+    },
+    {
+        "matricule": "2023004",
+        "nom": "Rossi",
+        "prenom": "Luca",
+        "annee_etude": 2,
+        "ects_total_inscrits": 13,
+        "ects_total_reussis": 13,
+        "moyenne_ponderee": 11.31,
+        "reussite": true,
+        "details": [
+            {
+                "mnemonique": "MAT201",
+                "intitule": "Analyse mathématique II",
+                "credit": 5,
+                "titulaire": "Pr. Lefèvre",
+                "note": 10
+            },
+            {
+                "mnemonique": "STA200",
+                "intitule": "Statistiques inférentielles",
+                "credit": 5,
+                "titulaire": "Pr. Dubois",
+                "note": 11
+            },
+            {
+                "mnemonique": "SOC130",
+                "intitule": "Sociologie générale",
+                "credit": 3,
+                "titulaire": "Pr. Colin",
+                "note": 14
+            }
+        ]
+    },
+    {
+        "matricule": "2023004",
+        "nom": "Rossi",
+        "prenom": "Luca",
+        "annee_etude": 3,
+        "ects_total_inscrits": 17,
+        "ects_total_reussis": 17,
+        "moyenne_ponderee": 12.35,
+        "reussite": false,
+        "details": [
+            {
+                "mnemonique": "PSY310",
+                "intitule": "Neuropsychologie",
+                "credit": 6,
+                "titulaire": "Dr. Bernard",
+                "note": 12
+            },
+            {
+                "mnemonique": "NEU301",
+                "intitule": "Neurosciences expérimentales",
+                "credit": 6,
+                "titulaire": "Dr. Bernard",
+                "note": 13
+            },
+            {
+                "mnemonique": "STA300",
+                "intitule": "Modélisation statistique",
+                "credit": 5,
+                "titulaire": "Pr. Dubois",
+                "note": 12
+            },
+            {
+                "mnemonique": "INF300",
+                "intitule": null,
+                "credit": null,
+                "titulaire": null,
+                "note": null
+            }
+        ]
+    },
+    {
+        "matricule": "2023005",
+        "nom": "Bernard",
+        "prenom": "Sophie",
+        "annee_etude": 2,
+        "ects_total_inscrits": 14,
+        "ects_total_reussis": 14,
+        "moyenne_ponderee": 14.07,
+        "reussite": true,
+        "details": [
+            {
+                "mnemonique": "INF220",
+                "intitule": "Structures de données",
+                "credit": 6,
+                "titulaire": "Dr. Martin",
+                "note": 15
+            },
+            {
+                "mnemonique": "PSY210",
+                "intitule": "Psychologie cognitive",
+                "credit": 5,
+                "titulaire": "Dr. Moreau",
+                "note": 13
+            },
+            {
+                "mnemonique": "SOC130",
+                "intitule": "Sociologie générale",
+                "credit": 3,
+                "titulaire": "Pr. Colin",
+                "note": 14
+            }
+        ]
+    },
+    {
+        "matricule": "2023006",
+        "nom": "Haddad",
+        "prenom": "Amine",
+        "annee_etude": 1,
+        "ects_total_inscrits": 11,
+        "ects_total_reussis": 11,
+        "moyenne_ponderee": 11.64,
+        "reussite": true,
+        "details": [
+            {
+                "mnemonique": "PSY100",
+                "intitule": "Introduction à la psychologie",
+                "credit": 4,
+                "titulaire": "Dr. Moreau",
+                "note": 13
+            },
+            {
+                "mnemonique": "HIS115",
+                "intitule": "Histoire contemporaine",
+                "credit": 3,
+                "titulaire": "Pr. Fontaine",
+                "note": 12
+            },
+            {
+                "mnemonique": "STA100",
+                "intitule": "Statistiques de base",
+                "credit": 4,
+                "titulaire": "Pr. Dubois",
+                "note": 10
+            }
+        ]
+    }
+]
